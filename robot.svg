@@ -108,7 +108,7 @@
 
 <!-- Stats table -->
 <text x="16" y="80" class="mono dim" font-size="9">REPOS</text><text x="120" y="80" class="mono primary" font-size="9">153</text>
-<text x="16" y="102" class="mono dim" font-size="9">STARS</text><text x="120" y="102" class="mono primary" font-size="9">3</text>
+<text x="16" y="102" class="mono dim" font-size="9">STARS</text><text x="120" y="102" class="mono primary" font-size="9">4</text>
 <text x="16" y="124" class="mono dim" font-size="9">FOLLOWERS</text><text x="120" y="124" class="mono primary" font-size="9">3</text>
 <text x="16" y="146" class="mono dim" font-size="9">FOLLOWING</text><text x="120" y="146" class="mono primary" font-size="9">6</text>
 <text x="16" y="168" class="mono dim" font-size="9">FORKS</text><text x="120" y="168" class="mono primary" font-size="9">1</text>
@@ -242,7 +242,7 @@
 <text x="4" y="94" class="mono primary" font-size="8.5">  [STATUS]    ACTIVE</text>
 <text x="4" y="108" class="mono primary" font-size="8.5">$ cat /sys/stats.json</text>
 <text x="4" y="122" class="mono primary" font-size="8.5">  repos    : 153</text>
-<text x="4" y="136" class="mono primary" font-size="8.5">  stars    : 3</text>
+<text x="4" y="136" class="mono primary" font-size="8.5">  stars    : 4</text>
 <text x="4" y="150" class="mono primary" font-size="8.5">  followers: 3</text>
 <text x="4" y="164" class="mono primary" font-size="8.5">  forks    : 1</text>
 <text x="4" y="178" class="mono primary" font-size="8.5">$ ls /arsenal/</text>
@@ -252,7 +252,7 @@
 <text x="4" y="234" class="mono primary" font-size="8.5">  Active: running (armed)</text>
 <text x="4" y="248" class="mono primary" font-size="8.5">$ ping -c1 adversary.net</text>
 <text x="4" y="262" class="mono primary" font-size="8.5">  INTERCEPTED: packet nulled</text>
-<text x="4" y="276" class="mono primary" font-size="8.5">$ last_sync: 2026-12-03 19:17 UTC</text>
+<text x="4" y="276" class="mono primary" font-size="8.5">$ last_sync: 2026-12-04 12:48 UTC</text>
 <text x="4" y="290" class="mono primary" font-size="8.5">  [OK] all systems nominal</text>
 <text x="4" y="304" class="mono primary" font-size="8.5">$ whoami</text>
 <text x="4" y="318" class="mono primary" font-size="8.5">  ArapKBett</text>
@@ -263,7 +263,7 @@
 <text x="4" y="388" class="mono primary" font-size="8.5">  [STATUS]    ACTIVE</text>
 <text x="4" y="402" class="mono primary" font-size="8.5">$ cat /sys/stats.json</text>
 <text x="4" y="416" class="mono primary" font-size="8.5">  repos    : 153</text>
-<text x="4" y="430" class="mono primary" font-size="8.5">  stars    : 3</text>
+<text x="4" y="430" class="mono primary" font-size="8.5">  stars    : 4</text>
 <text x="4" y="444" class="mono primary" font-size="8.5">  followers: 3</text>
 <text x="4" y="458" class="mono primary" font-size="8.5">  forks    : 1</text>
 <text x="4" y="472" class="mono primary" font-size="8.5">$ ls /arsenal/</text>
@@ -273,7 +273,7 @@
 <text x="4" y="528" class="mono primary" font-size="8.5">  Active: running (armed)</text>
 <text x="4" y="542" class="mono primary" font-size="8.5">$ ping -c1 adversary.net</text>
 <text x="4" y="556" class="mono primary" font-size="8.5">  INTERCEPTED: packet nulled</text>
-<text x="4" y="570" class="mono primary" font-size="8.5">$ last_sync: 2026-12-03 19:17 UTC</text>
+<text x="4" y="570" class="mono primary" font-size="8.5">$ last_sync: 2026-12-04 12:48 UTC</text>
 <text x="4" y="584" class="mono primary" font-size="8.5">  [OK] all systems nominal</text>
       </g>
     </g>
@@ -408,6 +408,6 @@
 <text x="16" y="494" class="mono dim" font-size="8">
   CONTACTS: bettarap254@gmail.com | github.com/ArapKBett | x.com/kp15_5 | arapbett.onrender.com
 </text>
-<text x="820" y="494" class="mono dim" font-size="8">SYNC: 2026-12-03 19:17 UTC</text>
+<text x="820" y="494" class="mono dim" font-size="8">SYNC: 2026-12-04 12:48 UTC</text>
 
 </svg>
